@@ -4,6 +4,6 @@
 
 ###Documentation
 * Types
-    * Simple type
+    * [[Simple type]]
     * Wrapper type
     * Object type
