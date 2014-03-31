@@ -30,6 +30,6 @@ public function method($names)
 
 In the input parameter now is defined array of the `strings`.
 
-###Live example
+###Example
 
 [SimpleTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/SimpleExampleSoapServer.php)
