@@ -32,4 +32,4 @@ In the input parameter now is defined array of the `strings`.
 
 ###Live example
 
-[SimpleTypeExample](examples/SimpleExampleSoapServer.php)
+[SimpleTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/SimpleExampleSoapServer.php)
