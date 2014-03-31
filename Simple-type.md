@@ -16,3 +16,20 @@ public function method($name)
 ```
 
 This type of the annotation - `@param` - allows to the create simple input parameter type `string` for the variable - `$name`.
+
+###Usage 2
+
+You can also use the `arrays` of the simple types.
+
+```
+/**
+* @param string[] $names
+*/
+public function method($names)
+```
+
+In the input parameter now is defined array of the `strings`.
+
+###Live example
+
+[SimpleTypeExample](examples/SimpleExampleSoapServer.php)
