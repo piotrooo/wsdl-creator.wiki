@@ -1,4 +1,4 @@
-To install wsdl-creator at your project use [composer](http://getcomposer.org).
+To install the **wsdl-creator** at your project use [composer](http://getcomposer.org).
 
 ###Create the new project:
 
