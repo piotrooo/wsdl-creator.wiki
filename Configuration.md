@@ -9,7 +9,7 @@ $wsdl = new \WSDL\WSDLCreator('ClassName', 'http://localhost/wsdl-creator/ClassN
 $wsdl->setNamespace("http://foo.bar/");
 ```
 
-`SOAP` server must be created in location specified in the `WSDLCreator`.
+`SOAP` server must be created in the location specified in the `WSDLCreator`.
 
 ```php
 $server = new SoapServer(null, array(
@@ -40,8 +40,8 @@ if (isset($_GET['wsdl'])) {
 $server = new SoapServer(null, array(
     'uri' => 'http://localhost/wsdl-creator/ClassName.php'
 ));
-$server->setClass('ClassName');
+$server->setniegoClass('ClassName');
 $server->handle();
 ```
 
-Now if we try to call the address `http://localhost/wsdl-creator/ClassName.php?wsdl` you receive the `WSDL` document.
+Now if you try to call the address `http://localhost/wsdl-creator/ClassName.php?wsdl` in response you receive the `WSDL` document.
