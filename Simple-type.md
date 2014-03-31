@@ -21,7 +21,7 @@ This type of the annotation - `@param` - allows to the create simple input param
 
 You can also use the `arrays` of the simple types.
 
-```
+```php
 /**
 * @param string[] $names
 */
