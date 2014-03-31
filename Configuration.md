@@ -9,7 +9,7 @@ $wsdl = new \WSDL\WSDLCreator('ClassName', 'http://localhost/wsdl-creator/ClassN
 $wsdl->setNamespace("http://foo.bar/");
 ```
 
-SOAP server must be created in location specified in the `WSDLCreator`.
+`SOAP` server must be created in location specified in the `WSDLCreator`.
 
 ```php
 $server = new SoapServer(null, array(
