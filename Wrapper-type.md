@@ -1,6 +1,39 @@
 ###Annotations
 
+- `@desc` method documentation description
+- `@param` wrapper[] @className=ClassName
+- `@return` wrapper @className=\Namespace\To\ClassName
+
+###Class User
+
+```php
+class User
+{
+    /**
+     * @type int
+     */
+    public $id;
+    /**
+     * @type string
+     */
+    public $name;
+    /**
+     * @type int
+     */
+    public $age;
+}
+```
+
 ###Usage 1
+
+```php
+/**
+* @param wrapper $user @className=User
+*/
+public function method($user)
+```
+
+This type of the annotation allows you to passing object (`User`) into method. You create object with all public fields in the wrapped class, which are `@type` annotation.
 
 ###Example
 
