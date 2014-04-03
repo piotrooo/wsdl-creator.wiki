@@ -5,5 +5,5 @@
 ###Documentation
 * Types
     * [[Simple type]]
-    * Wrapper type
+    * [[Wrapper type]]
     * Object type
