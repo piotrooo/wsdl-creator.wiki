@@ -35,6 +35,17 @@ public function method($user)
 
 This type of the annotation allows you to passing object (`User`) into method. You create object with all public fields in the wrapped class, which are `@type` annotation.
 
+###Usage 2
+
+```php
+/**
+* @param wrapper[] $user @className=User
+*/
+public function method($user)
+```
+
+In this example, you can creating array of wrappers.
+
 ###Example
 
 [WrapperTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/WrapperExampleSoapServer.php)
