@@ -39,9 +39,9 @@ This type of the annotation allows you to passing object (`User`) into method. Y
 
 ```php
 /**
-* @param wrapper[] $user @className=User
+* @param wrapper[] $users @className=User
 */
-public function method($user)
+public function method($users)
 ```
 
 In this example, you can creating array of wrappers.
