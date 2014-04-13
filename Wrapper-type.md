@@ -1,8 +1,8 @@
 ###Annotations
 
 - `@desc` method documentation description
-- `@param` wrapper[] **@className=ClassName**
-- `@return` wrapper **@className=\Namespace\To\ClassName**
+- `@param` wrapper[] $name **@className=ClassName**
+- `@return` wrapper $name **@className=\Namespace\To\ClassName**
 
 ###Class User
 
