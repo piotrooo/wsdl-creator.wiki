@@ -6,4 +6,4 @@
 * Types
     * [[Simple type]]
     * [[Wrapper type]]
-    * Object type
+    * [[Object type]]
