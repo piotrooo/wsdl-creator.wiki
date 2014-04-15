@@ -53,6 +53,28 @@ public function method($name)
 
 In this example is similar to the above, but in **notes** field you can pass array of strings.
 
+###Usage 3
+
+```php
+/**
+* @param object[] $names @string=$note @int=$age
+*/
+public function method($names)
+```
+
+This example input parameter in an array of objects, which can be represent by:
+
+```php
+$obj1 = new stdClass();
+$obj1->note = 'string';
+$obj1->age = 12;
+$obj2 = new stdClass();
+$obj2->note = 'string';
+$obj2->age = 12;
+
+$names[] = $obj1;
+$names[] = $obj2;
+```
 
 ###Example
 
