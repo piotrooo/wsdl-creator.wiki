@@ -98,6 +98,28 @@ public function method($name)
 
 Inside the object you can define wrapper to class and append other in-the-fly created field (**id**).
 
+###Usage 6
+
+```php
+/**
+* @param object $name @(wrapper[] $wrappers @className=\Namespace\To\ClassName) @int=$id
+*/
+public function method($name)
+```
+
+This example is almost identically as above, but in this case you define array of wrappers.
+
+###Usage 7
+
+```php
+/**
+* @param object[] $names @(wrapper $wrapp @className=\Namespace\To\ClassName) @int=$id
+*/
+public function method($names)
+```
+
+Array of object with wrapper set as field inside the object.
+
 ###Example
 
 [ObjectTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/ObjectExampleSoapServer.php)
