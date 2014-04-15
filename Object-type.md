@@ -76,6 +76,28 @@ $names[] = $obj1;
 $names[] = $obj2;
 ```
 
+###Usage 4
+
+```php
+/**
+* @param object[] $names @string[]=$notes @int=$age
+*/
+public function method($names)
+```
+
+Array of objects contains array of simple type - **notes**.
+
+###Usage 5
+
+```php
+/**
+* @param object $name @(wrapper $wrapp @className=\Namespace\To\ClassName) @int=$id
+*/
+public function method($name)
+```
+
+Inside the object you can define wrapper to class and append other in-the-fly created field (**id**).
+
 ###Example
 
 [ObjectTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/ObjectExampleSoapServer.php)
