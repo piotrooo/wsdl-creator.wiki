@@ -1,8 +1,8 @@
-###Tutorials:
+### Tutorials:
 * [[Installation]]
 * [[Configuration]]
 
-###Documentation
+### Documentation
 * Types
     * [[Simple type]]
     * [[Wrapper type]]
