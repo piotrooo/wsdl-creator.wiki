@@ -1,4 +1,4 @@
-###Annotations
+### Annotations
 
 - `@desc` method documentation description
 - `@param` type **$variable_name**
@@ -6,7 +6,7 @@
 
 For all of the `types` please visit [this site](http://infohost.nmt.edu/tcc/help/pubs/rnc/xsd.html#xsd-types).
 
-###Usage 1
+### Usage 1
 
 ```php
 /**
@@ -17,7 +17,7 @@ public function method($name)
 
 This type of the annotation - `@param` - allows to the create simple input parameter type `string` for the variable - `$name`.
 
-###Usage 2
+### Usage 2
 
 You can also use the `arrays` of the simple types.
 
@@ -30,6 +30,6 @@ public function method($names)
 
 In the input parameter now is defined array of the `strings`.
 
-###Example
+### Example
 
 [SimpleTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/SimpleExampleSoapServer.php)
