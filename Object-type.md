@@ -1,4 +1,4 @@
-###Annotations
+### Annotations
 
 - `@desc` method documentation description
 - `@param` object $name @string=$note @int=$age
@@ -11,7 +11,7 @@
 - `@param` object[] $name @(wrapper[] $wrappers @className=\Namespace\To\ClassName) @int=$id
 - `@return`
 
-###Class User
+### Class User
 
 ```php
 class User
@@ -31,7 +31,7 @@ class User
 }
 ```
 
-###Usage 1
+### Usage 1
 
 ```php
 /**
@@ -42,7 +42,7 @@ public function method($name)
 
 This method accept input object with **note** (string) and **age** (int) fields.
 
-###Usage 2
+### Usage 2
 
 ```php
 /**
@@ -53,7 +53,7 @@ public function method($name)
 
 In this example is similar to the above, but in **notes** field you can pass array of strings.
 
-###Usage 3
+### Usage 3
 
 ```php
 /**
@@ -76,7 +76,7 @@ $names[] = $obj1;
 $names[] = $obj2;
 ```
 
-###Usage 4
+### Usage 4
 
 ```php
 /**
@@ -98,7 +98,7 @@ public function method($name)
 
 Inside the object you can define wrapper to class and append other in-the-fly created field (**id**).
 
-###Usage 6
+### Usage 6
 
 ```php
 /**
@@ -109,7 +109,7 @@ public function method($name)
 
 This example is almost identically as above, but in this case you define array of wrappers.
 
-###Usage 7
+### Usage 7
 
 ```php
 /**
@@ -120,6 +120,6 @@ public function method($names)
 
 Array of object with wrapper set as field inside the object.
 
-###Example
+### Example
 
 [ObjectTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/ObjectExampleSoapServer.php)
