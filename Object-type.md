@@ -87,7 +87,7 @@ public function method($names)
 
 Array of objects contains array of simple type - **notes**.
 
-###Usage 5
+### Usage 5
 
 ```php
 /**
