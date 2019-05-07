@@ -1,10 +1,10 @@
-###Annotations
+### Annotations
 
 - `@desc` method documentation description
 - `@param` wrapper[] $name **@className=ClassName**
 - `@return` wrapper $name **@className=\Namespace\To\ClassName**
 
-###Class User
+### Class User
 
 ```php
 class User
@@ -24,7 +24,7 @@ class User
 }
 ```
 
-###Usage 1
+### Usage 1
 
 ```php
 /**
@@ -35,7 +35,7 @@ public function method($user)
 
 This type of the annotation allows you to passing object (`User`) into method. You create object with all public fields in the wrapped class, which are `@type` annotation.
 
-###Usage 2
+### Usage 2
 
 ```php
 /**
@@ -46,6 +46,6 @@ public function method($users)
 
 In this example, you can creating array of wrappers.
 
-###Example
+### Example
 
 [WrapperTypeExample](https://github.com/piotrooo/wsdl-creator/blob/master/examples/WrapperExampleSoapServer.php)
