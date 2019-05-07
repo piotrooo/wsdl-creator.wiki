@@ -1,10 +1,10 @@
 To install the **wsdl-creator** at your project use [composer](http://getcomposer.org).
 
-###Create the new project:
+### Create the new project:
 
 `composer.phar create-project piotrooo/wsdl-creator myproject`
 
-###or add to the composer.json file:
+### or add to the composer.json file:
 
 ```
 require: {
