@@ -40,7 +40,7 @@ if (isset($_GET['wsdl'])) {
 $server = new SoapServer(null, array(
     'uri' => 'http://localhost/wsdl-creator/ClassName.php'
 ));
-$server->setniegoClass('ClassName');
+$server->setClass('ClassName');
 $server->handle();
 ```
 
